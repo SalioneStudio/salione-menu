@@ -15,3 +15,14 @@
 .slm nav div{padding:7px 0}
 .slm a:hover,.slm button:hover{background:#142c49;color:white}
 .slm :focus-visible{outline:2px solid #0466c8;outline-offset:-3px}
+.slm a img{width:36px;height:36px;object-fit:cover;border-radius:9px;margin-inline-end:12px}
+.slm section:not(:empty){padding:12px;background:#0466c811;border-radius:14px;margin-bottom:12px}
+.slm section a{margin-top:5px}
+.slm header{position:static;background:transparent;height:auto}
+.slm nav{text-align:start}
+.slm[data-theme=dark] dialog,.slm[data-theme=dark] nav div a,.slm[data-theme=dark] section a{background:#121923;color:#fff}
+.slm[data-theme=dark] input,.slm[data-theme=dark] dialog button{background:#25344a;color:white}
+@media(prefers-color-scheme:dark){
+.slm[data-theme=auto] dialog,.slm[data-theme=auto] nav div a,.slm[data-theme=auto] section a{background:#121923;color:#fff}
+.slm[data-theme=auto] input,.slm[data-theme=auto] dialog button{background:#25344a;color:white}}
+@media(prefers-reduced-motion:no-preference){.slm dialog[open],.slm nav div{animation:slmIn .18s ease-out}@keyframes slmIn{from{opacity:0;transform:translateY(7px)}}}
